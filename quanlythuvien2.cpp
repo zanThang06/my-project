@@ -262,7 +262,12 @@ int menu_muon_tra(){
 	cin>>chose;
 	return chose;
 }
+int sum(int a ,int b ){
+	return a+b;
+}
 int main(){
+	int a = 7 ; b = 8;
+	sum(a ,b);
 	int size1 = 0, size2 = 0;
 	Student *students = new Student[size1];
 	Book *books = new Book[size2];
